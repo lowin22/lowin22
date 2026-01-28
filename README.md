@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Software+Developer;Backend+%26+Full-Stack+Developer;Business+Informatics+Student;Always+learning+new+things&center=true&width=520&height=50">
+    <img src="https://readme-typing-svg.herokuapp.com?lines=Software+Developer;Backend+%26+Full-Stack+Developer;Business+Informatics;Always+learning+new+things&center=true&width=520&height=50">
   </a>
 </p>
 
